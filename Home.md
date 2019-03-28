@@ -1,1 +1,2 @@
-go to third_party and then openthread and make
+go to third_party and then openthread
+type make 
